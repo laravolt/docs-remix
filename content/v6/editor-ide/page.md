@@ -1,10 +1,10 @@
 ---
-title: Editor & IDE Setup
-description: The right tools for efficient Laravel development
+title: 'Laravel Editor Setup: VS Code vs PhpStorm vs Vim'
+description: 'Compare VS Code, PhpStorm and Vim for Laravel: price, Laravel extensions, debugging, performance and who each fits, plus step-by-step editor setup.'
 nextjs:
   metadata:
-    title: Editor & IDE Setup for Laravel Development
-    description: Recommended editors, IDEs, and extensions to supercharge your Laravel and Laravolt development workflow.
+    title: 'Laravel Editor Setup: VS Code vs PhpStorm vs Vim'
+    description: 'Compare VS Code, PhpStorm and Vim for Laravel: price, Laravel extensions, debugging, performance and who each fits, plus step-by-step editor setup.'
 ---
 
 Choosing the right development environment significantly impacts your productivity and code quality. This guide provides recommendations for setting up your editor or IDE for efficient Laravel and Laravolt development.
@@ -14,6 +14,20 @@ Choosing the right development environment significantly impacts your productivi
 ## Overview
 
 A well-configured development environment makes coding more efficient, helps catch errors early, and provides features like autocompletion, debugging, and code navigation. While personal preference plays a significant role in choosing your tools, we recommend several options that work particularly well for Laravel and PHP development.
+
+## VS Code vs PhpStorm vs Vim for Laravel
+
+All three work well for Laravel. The real differences are price, how much Laravel awareness you get out of the box, and how much setup you are willing to do. The table summarizes them; the sections below walk through VS Code and PhpStorm setup in detail.
+
+| | VS Code | PhpStorm | Vim |
+| --- | --- | --- | --- |
+| **Price** | Free | Paid [JetBrains subscription](https://www.jetbrains.com/phpstorm/), with a free trial; free for students and teachers | Free ([charityware license](https://vimhelp.org/uganda.txt.html)) |
+| **Laravel extensions / plugins** | [PHP Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client), the community [Laravel Extension Pack](https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-extension-pack) and the [official Laravel extension](https://github.com/laravel/vs-code-extension) | PHP support built in, and [Laravel Idea](https://laravel-idea.com/) is now included in PhpStorm; a [Laravel plugin](https://plugins.jetbrains.com/plugin/7532-laravel) is also available | A PHP language server such as Intelephense or Phpactor, connected through an LSP plugin; you assemble the setup yourself |
+| **Debugging** | [PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug) extension for Xdebug | Built-in [Xdebug integration](https://www.jetbrains.com/help/phpstorm/configuring-xdebug.html); the Xdebug extension must be installed for PHP | Xdebug through a DBGp client plugin such as [vdebug](https://github.com/vim-vdebug/vdebug) |
+| **Performance** | Lightweight, fast startup; slows down as you add extensions | Heaviest of the three: JetBrains lists [8 GB of RAM](https://www.jetbrains.com/help/phpstorm/system-requirements.html) as the baseline | Lightest; runs in a terminal and starts instantly |
+| **Best for** | Most Laravel developers who want a free editor and are happy to install extensions | Teams and full-time PHP developers who want refactoring, database tools and debugging to work without configuration | Developers who already work in Vim and the terminal, or who edit on remote servers over SSH |
+
+**Our recommendation:** start with VS Code if you are new to Laravel or want zero cost. Choose PhpStorm if you write PHP all day and want the tooling to work out of the box. Choose Vim only if you already know its keybindings, because the Laravel and debugging setup is yours to maintain.
 
 ## Recommended Editors
 
