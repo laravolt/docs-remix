@@ -19,7 +19,7 @@ Released 24 November 2026. [Release notes](https://github.com/laravolt/laravolt/
   4. Give `autoFilter()` and `autoSort()` on `DB::table()` a list of columns as the last argument, such as `autoFilter(['name', 'roles.name'])`. Without it they do nothing.
   5. Use `%s` as the placeholder in every `dropdownDB()` query.
   6. On 7.0, 6.19, 5.7 and 5.5, grant `laravolt::manage-settings` to roles that edit settings and do not hold `*`.
-  7. On 5.5 with Laravel 9 and PHP 8.0, move to PHP 8.1 or newer first. The fixed `symfony/http-foundation` for Laravel 9 (6.4.53) needs it.
+  7. On 5.5 or 5.7 with Laravel 9 and PHP 8.0, move to PHP 8.1 or newer first. The fixed `symfony/http-foundation` for Laravel 9 (6.4.53) needs it.
 - **8.4.2 is a security release for the media upload path. Everyone should upgrade now.** [Release notes](https://github.com/laravolt/laravolt/releases/tag/v8.4.2). The same fix is in [7.0.1](https://github.com/laravolt/laravolt/releases/tag/v7.0.1), [6.19.3](https://github.com/laravolt/laravolt/releases/tag/v6.19.3), [5.7.2](https://github.com/laravolt/laravolt/releases/tag/v5.7.2) and [5.5.1](https://github.com/laravolt/laravolt/releases/tag/v5.5.1).
   - Uploads are checked on the server against the list in the new `config/media-upload.php`.
 - **Upgrading to 8.4.2:** SVG and XML are no longer accepted as media uploads by default. If your users upload file types that are not on the list, publish the config with `php artisan vendor:publish --tag=laravolt-media-config` and add them.
