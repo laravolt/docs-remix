@@ -11,6 +11,13 @@ nextjs:
 
 Released 24 November 2026. [Release notes](https://github.com/laravolt/laravolt/releases/tag/v8.4.0).
 
+- **8.4.3 is a security release for lists and dropdowns. Everyone should upgrade now.** [Release notes](https://github.com/laravolt/laravolt/releases/tag/v8.4.3). The same fix is in [7.0.2](https://github.com/laravolt/laravolt/releases/tag/v7.0.2), [6.19.4](https://github.com/laravolt/laravolt/releases/tag/v6.19.4), [5.7.3](https://github.com/laravolt/laravolt/releases/tag/v5.7.3) and [5.5.2](https://github.com/laravolt/laravolt/releases/tag/v5.5.2).
+- **Upgrading to 8.4.3:**
+  1. `composer require laravolt/laravolt:^8.4.3`
+  2. Check the lists that sort by a relation. The relation method needs a return type (`public function province(): BelongsTo`), or the name must be listed in the model: `protected $sortableColumns = ['name', 'province.name'];`. Without either, the list loads in its default order.
+  3. Give `autoFilter()` and `autoSort()` on `DB::table()` a list of columns as the last argument, such as `autoFilter(['name', 'roles.name'])`. Without it they do nothing.
+  4. Use `%s` as the placeholder in every `dropdownDB()` query.
+  5. On 7.0, 6.19, 5.7 and 5.5, grant `laravolt::manage-settings` to roles that edit settings and do not hold `*`.
 - **8.4.2 is a security release for the media upload path. Everyone should upgrade now.** [Release notes](https://github.com/laravolt/laravolt/releases/tag/v8.4.2). The same fix is in [7.0.1](https://github.com/laravolt/laravolt/releases/tag/v7.0.1), [6.19.3](https://github.com/laravolt/laravolt/releases/tag/v6.19.3), [5.7.2](https://github.com/laravolt/laravolt/releases/tag/v5.7.2) and [5.5.1](https://github.com/laravolt/laravolt/releases/tag/v5.5.1).
   - Uploads are checked on the server against the list in the new `config/media-upload.php`.
 - **Upgrading to 8.4.2:** SVG and XML are no longer accepted as media uploads by default. If your users upload file types that are not on the list, publish the config with `php artisan vendor:publish --tag=laravolt-media-config` and add them.
