@@ -126,7 +126,7 @@ docker compose exec php bun run dev
 
 The app answers on http://localhost:8080 and Mailpit on http://localhost:8025.
 
-For production, build on `laravoltdev/image:php8.5-prod-v2.1.0` and pin the versioned tag. The [starter kit](https://github.com/laravolt/laravel-starter-kit/blob/main/docker/frankenphp/prod.Dockerfile) includes a production Dockerfile.
+For production, build on `laravoltdev/image:php8.5-prod-v2.2.1` and pin the versioned tag. The [starter kit](https://github.com/laravolt/laravel-starter-kit/blob/main/docker/frankenphp/prod.Dockerfile) includes a production Dockerfile.
 
 ## Project structure
 
